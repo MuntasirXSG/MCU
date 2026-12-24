@@ -7,7 +7,7 @@
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-24 at 18 02 54 (1)" src="https://github.com/user-attachments/assets/d92ccf17-80b9-46b0-8226-9f5c37b148ed" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-24 at 18 02 56" src="https://github.com/user-attachments/assets/5281e259-ebc0-4fc6-a90a-96b0d871b860" /><img width="1600" height="900" alt="WhatsApp Image 2026-12-24 at 18 03 51" src="https://github.com/user-attachments/assets/553149e4-e634-4d91-a17e-0d24c74719f5" />
 <img width="5712" height="4284" alt="IMG_8680" src="https://github.com/user-attachments/assets/3d9058f1-506b-4471-b87f-97fea9762c5e" />
-<img width="809" height="568" alt="Screenshot 2026-09-19 173420" src="https://github.com/user-attachments/assets/7e0bffff-af82-43a4-8682-8521ae393587" />
+
 
 
 
