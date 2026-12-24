@@ -6,6 +6,17 @@
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-24 at 18 02 56" src="https://github.com/user-attachments/assets/5281e259-ebc0-4fc6-a90a-96b0d871b860" /><img width="1600" height="900" alt="WhatsApp Image 2026-12-24 at 18 03 51" src="https://github.com/user-attachments/assets/553149e4-e634-4d91-a17e-0d24c74719f5" />
 
 
-https://github.com/user-attachments/assets/3a975a80-2447-4947-80d5-6534c869495c
+<img width="1280" height="960" alt="photo_2026-12-24_17-41-19" src="https://github.com/user-attachments/assets/2dedd508-b99a-4c25-bd5b-b732acccf24d" />
+
+
+
+
+https://github.com/user-attachments/assets/fca2ae6c-8c35-4c96-bfb2-00b680843eef
+
+
+
+https://github.com/user-attachments/assets/fd91d674-4057-43f5-833d-56f18ce4517d
+
+
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-24 at 18 03 50" src="https://github.com/user-attachments/assets/45f734e9-69f7-45c0-8b36-4db270da67c5" />
